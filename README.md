@@ -1,6 +1,7 @@
 # Disproof of Problem 2.70 (I. V. Lvov) from *The Dniester Notebook*
 
 [![unsolved-science PR #4905](https://img.shields.io/badge/unsolved--science-PR%20%234905-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4905)
+[![Verify Lean 4](https://github.com/sntntHb/dniester-problem-2-70-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/dniester-problem-2-70-lean4/actions/workflows/verify.yml)
 
 Standalone, first-principles **Lean 4 (`v4.36.0`, `Init`-only, zero external imports)** formalization and Python verification of the negative resolution of **Problem 2.70** (posed by **I. V. Lvov**) from *The Dniester Notebook: Unsolved Problems in the Theory of Rings and Modules* (4th ed., 1993; English translation, 2006; `MATH-10009`).
 
